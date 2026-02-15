@@ -15,3 +15,4 @@ Epoch 2 Loss: 671.15
 The decreasing loss demonstrates successful model training.
 
 Future work includes multimodal extension inspired by FLARE framework.
+Last updated before PBL Mid-Term submission – 15 Feb 2026.
